@@ -1,27 +1,31 @@
 # Peblo AI Backend Challenge
 
 ## Overview
-This backend ingests PDF educational content, extracts text, stores structured chunks, generates quiz questions, and supports adaptive difficulty.
+This project implements a backend system that ingests PDF content, extracts text, generates quiz questions, and adapts difficulty based on student answers.
+
+## Tech Stack
+- Python
+- FastAPI
+- SQLite
+- PyMuPDF
 
 ## Features
-- PDF ingestion
-- SQLite storage
-- Quiz generation
-- Adaptive difficulty logic
-- REST APIs using FastAPI
+• PDF ingestion  
+• Quiz generation  
+• Adaptive difficulty logic  
+• REST API endpoints  
 
 ## Endpoints
-- POST /ingest
-- POST /generate-quiz
-- GET /quiz
-- POST /submit-answer
+POST /ingest – upload and process PDF  
+POST /generate-quiz – generate quiz question  
+GET /quiz – retrieve quiz questions  
+POST /submit-answer – evaluate answer  
 
 ## Run locally
+
+pip install -r requirements.txt
+
 python -m uvicorn app.main:app
 
-## Database
-SQLite (quiz.db)
-
-## Adaptive Logic
-Correct answer → medium difficulty  
-Wrong answer → easy difficulty
+Open:
+http://127.0.0.1:8000/docs
